@@ -34,13 +34,15 @@ There are some independent companies that did this like Sketch Search. Sketch Se
 # 2.2 Our Contribution
 
 We dont add any new dataset or method. Our aim is just find the closest match for sketch
-Instead, we attempt to synthesize the functionality of the categorization and image search systems in order to provide both “closest match” image results as well as ranked guesses at the object portrayed in a query sketch.We will use classification algorithm to make our result more accurate and efficient.
+[1]Instead, we attempt to synthesize the functionality of the categorization and image search systems in order to provide both “closest match” image results as well as ranked guesses at the object portrayed in a query sketch.We will use classification algorithm to make our result more accurate and efficient.
 
 
 
 
 
 # References
+[1]http://cvgl.stanford.edu/teaching/cs231a_winter1415/prev/projects/final_report.pdf
+
 http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/
 
 https://en.0wikipedia.org/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU2tldGNoXyhkcmF3aW5nKQ
