@@ -23,11 +23,14 @@ In this section, we reference some works that has been made by other engineers.
 # 2.1 Previous Work
 
 There are some independent companies that did this like Sketch Search. Sketch Serach is an android app which is developed by John Collomosse. However, there some companies who work on search by sketch. For example, Google have a web site for this. Also, Microsoft developed a software which called MindFinder.
-![](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/mindfinder-bicycle.png)
+<img src="https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/mindfinder-bicycle.png" width="700" height="400">
+
  
 # Figure 1. MindFinder
-![](https://lh3.googleusercontent.com/S-f87yF_0guIH5AYtognwKTFLNybgKmKspLNQaNZfiq5FSWuiWHWFoL1FbR_jQNVeQ=h900) 
-![](https://lh3.googleusercontent.com/DskfC-tJIGPGz5UvUA3adcNjjL8LUU8wc8we3MZgWZ9OmW_Kpc2CZNn_Q25txsCS6-U=h900)                          
+<img src="https://lh3.googleusercontent.com/S-f87yF_0guIH5AYtognwKTFLNybgKmKspLNQaNZfiq5FSWuiWHWFoL1FbR_jQNVeQ=h900" width="200" height="300">
+ 
+<img src="https://lh3.googleusercontent.com/DskfC-tJIGPGz5UvUA3adcNjjL8LUU8wc8we3MZgWZ9OmW_Kpc2CZNn_Q25txsCS6-U=h900" width="200" height="300">
+                          
 
 # Figure 2. Sketch Search
 
