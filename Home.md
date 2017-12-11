@@ -1,4 +1,4 @@
-Welcome to Search By Sketch 
+# Welcome to Search By Sketch 
 
 Emre Doğan Çakır 201311011
 Burak Alım 201211301
