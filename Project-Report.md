@@ -297,7 +297,9 @@ Use Case:
 • Give an opinion on Sketch
 
 • Check Opinion
- 
+
+<img src="https://i.hizliresim.com/7y4EQr.png" width="350" height="450"> 
+
 Figure 2 Draw Use Case Diagram
 
 
